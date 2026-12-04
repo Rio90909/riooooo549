@@ -541,7 +541,7 @@ export const portfolioData: PortfolioConfig = {
     email: 'huzaifanawaz679@gmail.com',
     emailHref: 'mailto:huzaifanawaz679@gmail.com',
     location: 'Safora Goth, Karachi',
-    whatsappHref: null,
+    whatsappHref: 'https://wa.me/923358016888',
     socials: [],
   },
 };
