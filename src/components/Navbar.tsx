@@ -1,6 +1,5 @@
 import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
-import { Menu, X } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
 
 export function Navbar() {
@@ -61,9 +60,18 @@ export function Navbar() {
           <a
             href="#home"
             onClick={() => handleLinkClick('#home')}
-            className="font-heading text-sm font-extrabold tracking-[0.1em] text-[#171717] whitespace-nowrap shrink-0 pr-5 border-r border-[#DEDAD1] transition-colors duration-200 hover:text-[#76572D]"
+            className="flex items-center gap-2.5 font-heading text-sm font-extrabold tracking-[0.1em] text-[#171717] whitespace-nowrap shrink-0 pr-5 border-r border-[#DEDAD1] transition-colors duration-200 hover:text-[#76572D]"
             aria-label={`${portfolioData.profile.fullName} — Home`}
           >
+            {portfolioData.profile.portraitImageUrl && (
+              <span className="block h-9 w-9 shrink-0 overflow-hidden rounded-full border border-[#76572D]">
+                <img
+                  src={portfolioData.profile.portraitImageUrl}
+                  alt=""
+                  className="h-full w-full scale-[1.55] object-cover object-[50%_16%]"
+                />
+              </span>
+            )}
             {portfolioData.profile.shortMonogram}
           </a>
 
@@ -103,8 +111,17 @@ export function Navbar() {
           <a
             href="#home"
             onClick={() => handleLinkClick('#home')}
-            className="font-heading text-sm font-extrabold tracking-[0.1em] text-[#171717] whitespace-nowrap shrink-0 py-2 px-1"
+            className="flex items-center gap-2.5 font-heading text-sm font-extrabold tracking-[0.1em] text-[#171717] whitespace-nowrap shrink-0 py-1 px-1"
           >
+            {portfolioData.profile.portraitImageUrl && (
+              <span className="block h-9 w-9 shrink-0 overflow-hidden rounded-full border border-[#76572D]">
+                <img
+                  src={portfolioData.profile.portraitImageUrl}
+                  alt=""
+                  className="h-full w-full scale-[1.55] object-cover object-[50%_16%]"
+                />
+              </span>
+            )}
             {portfolioData.profile.shortMonogram}
             <span className="ml-2.5 text-sm font-semibold tracking-normal text-[#444444] hidden sm:inline">
               {portfolioData.profile.fullName}
@@ -120,11 +137,6 @@ export function Navbar() {
             className="inline-flex h-11 min-w-[44px] items-center justify-center gap-2 rounded-full px-3.5 text-sm font-bold text-[#171717] transition-colors hover:bg-[#F3F1EC]"
           >
             <span>{mobileOpen ? 'Close' : 'Menu'}</span>
-            {mobileOpen ? (
-              <X className="h-4 w-4" strokeWidth={2} aria-hidden="true" />
-            ) : (
-              <Menu className="h-4 w-4" strokeWidth={2} aria-hidden="true" />
-            )}
           </button>
         </div>
       </div>

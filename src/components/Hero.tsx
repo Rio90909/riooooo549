@@ -68,10 +68,10 @@ export function Hero() {
           >
             <figure
               aria-label="Muhammad Huzaifa Nawaz, Online Reputation Management Expert"
-              className="relative flex aspect-[4/5] w-full flex-col items-center justify-center overflow-hidden border border-[#DEDAD1] bg-[#FAFAF8] p-8 text-center lg:aspect-auto lg:min-h-[540px]"
+              className="relative mx-auto flex aspect-[4/5] w-full max-w-[600px] flex-col items-center justify-center overflow-hidden border border-[#DEDAD1] bg-[#FAFAF8] p-8 text-center sm:aspect-[5/4] lg:mx-0 lg:aspect-auto lg:max-w-none lg:min-h-[500px]"
             >
               <div aria-hidden="true" className="pointer-events-none absolute inset-3.5 border border-[#E8E2D4]" />
-              <div className="relative h-40 w-40 overflow-hidden rounded-full border border-[#76572D] bg-[#FAFAF8] shadow-[0_0_0_12px_#F4F3EF] sm:h-44 sm:w-44">
+              <div className="relative h-40 w-40 overflow-hidden rounded-full border border-[#76572D] bg-[#FAFAF8] shadow-[0_0_0_12px_#F4F3EF] sm:h-44 sm:w-44 lg:h-52 lg:w-52">
                 {profile.portraitImageUrl ? (
                   <img
                     src={profile.portraitImageUrl}
