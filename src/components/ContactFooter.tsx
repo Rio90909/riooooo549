@@ -1,22 +1,11 @@
-import { useState } from 'react';
-import { ArrowUpRight, Check, Copy, Mail } from 'lucide-react';
+import { ArrowUpRight, Mail } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
 import { Reveal } from './Reveal';
 
 export function ContactFooter() {
   const { contact, profile } = portfolioData;
-  const [copied, setCopied] = useState(false);
   const currentYear = new Date().getFullYear();
 
-  const handleCopyEmail = async () => {
-    try {
-      await navigator.clipboard.writeText(contact.email);
-      setCopied(true);
-      window.setTimeout(() => setCopied(false), 2000);
-    } catch {
-      // Clipboard API unavailable in restricted contexts; mailto link remains primary
-    }
-  };
 
   return (
     <footer id="contact" className="bg-[#FAFAF8] text-[#171717]">
@@ -62,27 +51,12 @@ export function ContactFooter() {
             Call {contact.phoneDisplay}
           </a>
 
-          <div className="mt-6 flex w-full items-center gap-3 rounded-2xl border border-[#DEDAD1] bg-[#F4F3EF] px-4 py-[15px] text-left">
+          <a href={contact.emailHref} className="mt-6 flex w-full items-center gap-3 rounded-2xl border border-[#DEDAD1] bg-[#F4F3EF] px-4 py-[15px] text-left transition-colors hover:border-[#76572D]">
             <Mail className="h-5 w-5 shrink-0 text-[#171717]" strokeWidth={2} aria-hidden="true" />
-            <a
-              href={contact.emailHref}
-              className="min-w-0 break-all text-[13.5px] sm:text-sm font-bold leading-[1.45] text-[#171717] hover:text-[#76572D] transition-colors"
-            >
+            <span className="min-w-0 break-all text-[13.5px] sm:text-sm font-bold leading-[1.45] text-[#171717]">
               {contact.email}
-            </a>
-            <button
-              type="button"
-              onClick={handleCopyEmail}
-              aria-label="Copy email address"
-              className="ml-auto inline-flex h-[38px] w-[38px] shrink-0 items-center justify-center rounded-[11px] border border-[#DEDAD1] bg-white text-[#171717] transition-colors hover:border-[#76572D] hover:text-[#76572D]"
-            >
-              {copied ? (
-                <Check className="h-4 w-4" strokeWidth={2.5} aria-hidden="true" />
-              ) : (
-                <Copy className="h-4 w-4" strokeWidth={2} aria-hidden="true" />
-              )}
-            </button>
-          </div>
+            </span>
+          </a>
 
           <div className="mt-9 w-full text-center">
             <div aria-hidden="true" className="flex items-center gap-3">
