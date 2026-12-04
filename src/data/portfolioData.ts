@@ -229,7 +229,7 @@ export const portfolioData: PortfolioConfig = {
       'I help businesses build trust online through review management, reputation monitoring and Google Business Profile support.',
     primaryCtaLabel: 'Explore My Services',
     primaryCtaHref: '#services',
-    secondaryCtaLabel: 'Get in Touch',
+    secondaryCtaLabel: 'Contact Me',
     secondaryCtaHref: '#contact',
   },
   about: {
