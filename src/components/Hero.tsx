@@ -83,10 +83,18 @@ export function Hero() {
               className="relative flex aspect-[4/5] w-full flex-col items-center justify-center overflow-hidden border border-[#DEDAD1] bg-[#FAFAF8] p-8 text-center lg:aspect-auto lg:min-h-[540px]"
             >
               <div aria-hidden="true" className="pointer-events-none absolute inset-3.5 border border-[#E8E2D4]" />
-              <div className="relative flex h-40 w-40 items-center justify-center rounded-full border border-[#76572D] bg-[#FAFAF8] shadow-[0_0_0_12px_#F4F3EF] sm:h-44 sm:w-44">
-                <span className="font-serif text-[42px] tracking-[0.08em] text-[#171717]">
-                  {profile.shortMonogram}
-                </span>
+              <div className="relative h-40 w-40 overflow-hidden rounded-full border border-[#76572D] bg-[#FAFAF8] shadow-[0_0_0_12px_#F4F3EF] sm:h-44 sm:w-44">
+                {profile.portraitImageUrl ? (
+                  <img
+                    src={profile.portraitImageUrl}
+                    alt={profile.portraitAlt}
+                    className="h-full w-full scale-[1.16] object-cover object-[50%_14%]"
+                  />
+                ) : (
+                  <span className="flex h-full w-full items-center justify-center font-serif text-[42px] tracking-[0.08em] text-[#171717]">
+                    {profile.shortMonogram}
+                  </span>
+                )}
               </div>
               <figcaption className="relative mt-10 flex flex-col items-center">
                 <span className="font-heading text-[27px] font-extrabold leading-[1.2] text-[#171717]">
