@@ -21,7 +21,7 @@ export function Hero() {
           >
             <div>
               <h1
-                className="font-heading font-extrabold text-[#151515] tracking-[-0.035em] leading-[1.04] text-[clamp(2.45rem,4.9vw,4.1rem)] max-w-[15ch]"
+                className="font-heading font-bold text-[#151515] tracking-[-0.03em] leading-[1.08] text-[clamp(2.15rem,4.4vw,3.7rem)] max-w-[15ch]"
                 style={{ textWrap: 'balance' }}
               >
                 {hero.headline}
