@@ -118,33 +118,13 @@ export function ClientReviewsSection() {
               ))}
             </div>
 
-            {reviews.items.length > 0 && (
-              <button
-                type="button"
-                onClick={() => setIsPaused((prev) => !prev)}
-                aria-pressed={isPaused}
-                className="inline-flex min-h-[42px] items-center gap-2 border border-[#DEDAD1] bg-[#FAFAF8] px-4 py-2 text-xs sm:text-sm font-bold text-[#171717] transition-colors duration-200 hover:border-[#76572D] hover:text-[#76572D] whitespace-nowrap shrink-0"
-              >
-                {isPaused ? (
-                  <>
-                    <Play className="h-3.5 w-3.5 text-[#76572D]" aria-hidden="true" />
-                    <span>Resume</span>
-                  </>
-                ) : (
-                  <>
-                    <Pause className="h-3.5 w-3.5 text-[#444444]" aria-hidden="true" />
-                    <span>Pause</span>
-                  </>
-                )}
-              </button>
-            )}
           </div>
         </Reveal>
 
         {/* Honest Editorial Context Banner */}
         <Reveal
           delay={0.04}
-          className="mb-10 border border-[#DEDAD1] bg-[#FAFAF8] px-6 py-6 sm:px-8 sm:py-7 flex flex-col lg:flex-row lg:items-center justify-between gap-4"
+          className="mb-6 border border-[#DEDAD1] bg-[#FAFAF8] px-6 py-6 sm:px-8 sm:py-7 flex flex-col lg:flex-row lg:items-center justify-between gap-4"
         >
           <p className="font-heading text-base sm:text-lg font-bold leading-[1.55] text-[#171717] max-w-[56ch]">
             {reviews.introStatement}
@@ -155,6 +135,29 @@ export function ClientReviewsSection() {
             </p>
           )}
         </Reveal>
+
+        {reviews.items.length > 0 && (
+          <div className="mb-8 flex justify-start">
+            <button
+              type="button"
+              onClick={() => setIsPaused((prev) => !prev)}
+              aria-pressed={isPaused}
+              className="inline-flex min-h-[42px] items-center gap-2 border border-[#DEDAD1] bg-[#FAFAF8] px-4 py-2 text-xs sm:text-sm font-bold text-[#171717] transition-colors duration-200 hover:border-[#76572D] hover:text-[#76572D] whitespace-nowrap shrink-0"
+            >
+              {isPaused ? (
+                <>
+                  <Play className="h-3.5 w-3.5 text-[#76572D]" aria-hidden="true" />
+                  <span>Resume</span>
+                </>
+              ) : (
+                <>
+                  <Pause className="h-3.5 w-3.5 text-[#444444]" aria-hidden="true" />
+                  <span>Pause</span>
+                </>
+              )}
+            </button>
+          </div>
+        )}
       </div>
 
       {/* Full-Width Moving Review Marquee Track */}
