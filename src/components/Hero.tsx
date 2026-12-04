@@ -79,52 +79,26 @@ export function Hero() {
             className="lg:col-span-5 flex"
           >
             <figure
-              aria-label="Portrait of Muhammad Huzaifa Nawaz"
-              className="relative w-full aspect-[4/5] lg:aspect-auto lg:min-h-[540px] overflow-hidden border border-[#D8D0BE] bg-[radial-gradient(circle_at_50%_42%,#FFFFFF_0%,#F8F4EC_52%,#EFE8D8_100%)] p-6 sm:p-8 flex flex-col justify-between shadow-[0_24px_60px_rgba(23,23,23,0.08)]"
+              aria-label="Muhammad Huzaifa Nawaz, Online Reputation Management Expert"
+              className="relative flex aspect-[4/5] w-full flex-col items-center justify-center overflow-hidden border border-[#DEDAD1] bg-[#FAFAF8] p-8 text-center lg:aspect-auto lg:min-h-[540px]"
             >
-              <div aria-hidden="true" className="pointer-events-none absolute inset-4 sm:inset-5 border border-[#DCD4C2]" />
-              <span aria-hidden="true" className="pointer-events-none absolute top-4 left-4 sm:top-5 sm:left-5 h-5 w-5 border-t-[1.5px] border-l-[1.5px] border-[#9A7B45]" />
-              <span aria-hidden="true" className="pointer-events-none absolute top-4 right-4 sm:top-5 sm:right-5 h-5 w-5 border-t-[1.5px] border-r-[1.5px] border-[#9A7B45]" />
-              <span aria-hidden="true" className="pointer-events-none absolute bottom-4 left-4 sm:bottom-5 sm:left-5 h-5 w-5 border-b-[1.5px] border-l-[1.5px] border-[#9A7B45]" />
-              <span aria-hidden="true" className="pointer-events-none absolute bottom-4 right-4 sm:bottom-5 sm:right-5 h-5 w-5 border-b-[1.5px] border-r-[1.5px] border-[#9A7B45]" />
-
-              <div className="relative z-10 flex items-start justify-between gap-4 px-2 pt-1">
-                <span className="font-heading text-sm font-extrabold uppercase tracking-[0.18em] text-[#171717]">
+              <div aria-hidden="true" className="pointer-events-none absolute inset-3.5 border border-[#E8E2D4]" />
+              <div className="relative flex h-40 w-40 items-center justify-center rounded-full border border-[#76572D] bg-[#FAFAF8] shadow-[0_0_0_12px_#F4F3EF] sm:h-44 sm:w-44">
+                <span className="font-serif text-[42px] tracking-[0.08em] text-[#171717]">
                   {profile.shortMonogram}
                 </span>
-                <span className="max-w-[62%] text-right text-[11px] sm:text-xs font-bold uppercase leading-relaxed tracking-[0.14em] text-[#555555]">
-                  {profile.location}
-                </span>
               </div>
-
-              <div className="relative z-10 my-auto flex items-center justify-center py-8">
-                <div aria-hidden="true" className="absolute h-[min(82vw,360px)] w-[min(82vw,360px)] rounded-full border border-[#E0D6BE]" />
-                <div aria-hidden="true" className="absolute h-[min(74vw,322px)] w-[min(74vw,322px)] rounded-full border border-[#CBB98F]/70" />
-                <span aria-hidden="true" className="absolute left-[calc(50%-190px)] hidden h-px w-8 bg-[#9A7B45] sm:block" />
-                <span aria-hidden="true" className="absolute right-[calc(50%-190px)] hidden h-px w-8 bg-[#9A7B45] sm:block" />
-                <div className="relative aspect-square w-[min(66vw,284px)] overflow-hidden rounded-full bg-[#FAFAF8] shadow-[0_18px_45px_rgba(23,23,23,0.16)] ring-1 ring-[#B79A62] ring-offset-[10px] ring-offset-[#F8F4EC]">
-                  {profile.portraitImageUrl ? (
-                    <img
-                      src={profile.portraitImageUrl}
-                      alt={profile.portraitAlt}
-                      className="h-full w-full scale-[1.16] object-cover object-[50%_14%]"
-                    />
-                  ) : (
-                    <div className="flex h-full w-full items-center justify-center font-heading text-4xl font-extrabold tracking-[0.14em] text-[#171717]">
-                      {profile.shortMonogram}
-                    </div>
-                  )}
-                </div>
-              </div>
-
-              <figcaption className="relative z-10 mx-2 flex flex-col items-center gap-2 border-t border-[#DCD4C2] px-2 pt-4 text-center">
-                <span className="font-heading text-base sm:text-lg font-extrabold leading-snug text-[#171717]">
+              <figcaption className="relative mt-10 flex flex-col items-center">
+                <span className="font-heading text-[27px] font-extrabold leading-[1.2] text-[#171717]">
                   {profile.fullName}
                 </span>
-                <span className="flex items-center gap-3 text-[11px] sm:text-xs font-bold uppercase tracking-[0.22em] text-[#76572D]">
-                  <span aria-hidden="true" className="h-px w-7 bg-[#B79A62]" />
-                  ORM Practice
-                  <span aria-hidden="true" className="h-px w-7 bg-[#B79A62]" />
+                <span className="mt-4 text-xs font-extrabold uppercase leading-[1.8] tracking-[0.14em] text-[#76572D]">
+                  Online Reputation
+                  <br />
+                  Management Expert
+                </span>
+                <span className="mt-3 text-[15px] font-bold text-[#555555]">
+                  {profile.location}
                 </span>
               </figcaption>
             </figure>
