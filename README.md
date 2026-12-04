@@ -1,20 +1,9 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Muhammad Huzaifa Nawaz — Portfolio
 
-# Run and deploy your AI Studio app
+Online Reputation Management Expert portfolio website.
 
-This contains everything you need to run your app locally.
+Live: https://riooooo549.vercel.app
 
-View your app in AI Studio: https://ai.studio/apps/ad6b305a-358e-41e7-8684-b77df17034ac
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Run locally
+1. npm install
+2. npm run dev
