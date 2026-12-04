@@ -20,20 +20,8 @@ export function Hero() {
             className="lg:col-span-7 flex flex-col justify-between py-1"
           >
             <div>
-              <div className="pb-7 border-b border-[#DEDAD1]">
-                <p className="font-heading text-sm sm:text-[15px] font-extrabold uppercase tracking-[0.16em] text-[#151515]">
-                  {profile.fullName}
-                </p>
-                <div className="mt-2.5 flex items-center gap-3">
-                  <span className="h-[1.5px] w-8 bg-[#76572D]" aria-hidden="true" />
-                  <p className="text-sm sm:text-[15px] font-bold uppercase tracking-[0.12em] text-[#444444]">
-                    {profile.title}
-                  </p>
-                </div>
-              </div>
-
               <h1
-                className="mt-8 sm:mt-10 font-heading font-extrabold text-[#151515] tracking-[-0.035em] leading-[1.04] text-[clamp(2.45rem,4.9vw,4.1rem)] max-w-[15ch]"
+                className="font-heading font-extrabold text-[#151515] tracking-[-0.035em] leading-[1.04] text-[clamp(2.45rem,4.9vw,4.1rem)] max-w-[15ch]"
                 style={{ textWrap: 'balance' }}
               >
                 {hero.headline}
