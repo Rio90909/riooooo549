@@ -211,7 +211,7 @@ export const portfolioData: PortfolioConfig = {
     shortMonogram: 'MHN',
     title: 'Online Reputation Management Expert',
     location: 'Safora Goth, Karachi',
-    portraitImageUrl: '/huzaifa.webp',
+    portraitImageUrl: null, // Picture hidden for now; file stays at public/huzaifa.webp
     portraitAlt: 'Portrait of Muhammad Huzaifa Nawaz, Online Reputation Management Expert',
   },
   navigation: [
